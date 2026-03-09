@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 68103024 Manitchanan Pislaengam</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <script src="js/bootstrap.min.js"></script>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-sm navbar-dark bg-dark">
+        <div class="container">
+            <a href="#" class="navbar-brand">Manitchanan Pitlaengam</a>
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar1">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div id="navbar1" class="collapse navbar-collapse">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link fs-3" data-bs-toggle="modal" data-bs-target="#myModal">หน้าแรก</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fs-3" data-bs-toggle="modal" data-bs-target="#myModal">บริการ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fs-3" data-bs-toggle="modal" data-bs-target="#myModal">เกี่ยวกับเรา</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fs-3" data-bs-toggle="modal" data-bs-target="#myModal">ติดต่อเรา</a>
+                    </li>
+                </ul>
+                <!-- Modal -->
+                <div class="modal fade" id="myModal">
+                    <div class="modal-dialog">
+                        <div class="modal-content">
+                        <div class="modal-header">
+                        <h5 class="modal-title">ติดต่อเรา</h5>
+                        <button class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+                        <div class="modal-body">
+                            <form>
+                                <div class="form-group">
+                                    <label>อีเมล</label>
+                                    <input type="e-mail" placeholder="กรุณากรอกอีเมลของคุณ" class="form-control">
+                                </div>
+                            </form>
+                            <form>
+                                <div class="form-group">
+                                    <label>หัวข้อ</label>
+                                    <input type="text" placeholder="เสนอหัวข้องานของคุณ" class="form-control">
+                                </div>
+                            </form>
+                            <form>
+                                <div class="form-group">
+                                    <label>รายละเอียด</label>
+                                    <textarea id="" cols="30" rows="10" class="form-control"></textarea>
+                            </form>
+                        </div>
+                        <div class="modal-footer">
+                            <button class="btn btn-danger" data-bs-dismiss="modal">ยกเลิก</button>
+                            <button class="btn btn-outline-success">ส่งข้อมูล</button>
+                        </div>
+                        </div>
+                        
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </nav>
+
+
+    <header class="p-5 mb-4 text-center position-relative" style="
+    min-height: 500px; 
+    background-image: url('https://images.unsplash.com/photo-1452421822248-d4c2b47f0c81?auto=format&fit=crop&w=1920&q=80'); 
+    background-size: cover; 
+    background-position: center; 
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+">
+    <div style="
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.5); /* สีดำโปร่งแสง 50% */
+        z-index: 1;
+    "></div>
+
+    <div class="container py-5 text-white position-relative" style="z-index: 2;">
+        <h1 class="display-4 fw-bold mb-3">ยินดีต้อนรับสู่ Manitchanan Studio</h1>
+        <p class="fs-3">บริการถ่ายภาพและนำเที่ยวที่สร้างความทรงจำที่ดีที่สุดให้คุณ</p>
+        <hr class="my-4 border-light w-25 mx-auto">
+        <button class="btn btn-warning btn-lg px-5 shadow" type="button">จองบริการเลย</button>
+    </div>
+</header>
+
+<main class="container my-5">
+    <div class="row text-center">
+        <div class="col-md-4 mb-4">
+    <div class="card h-100 shadow-sm">
+        <div class="card-body">
+            <h3 class="card-title">ไกด์นำเที่ยว</h3>
+            <p class="card-text text-muted">บริการนำเที่ยวทั่วไทยโดยทีมงานมืออาชีพ</p>
+            <button class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#imgModal1">ดูรูปภาพเพิ่มเติม</button>
+        </div>
+    </div>
+</div>
+
+<div class="col-md-4 mb-4">
+    <div class="card h-100 shadow-sm">
+        <div class="card-body">
+            <h3 class="card-title">รับถ่ายภาพ</h3>
+            <p class="card-text text-muted">รับถ่ายภาพงานรับปริญญา งานแต่ง และงานอีเวนต์ต่างๆ</p>
+            <button class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#imgModal2">ดูรูปภาพเพิ่มเติม</button>
+        </div>
+    </div>
+</div>
+
+<div class="col-md-4 mb-4">
+    <div class="card h-100 shadow-sm">
+        <div class="card-body">
+            <h3 class="card-title">ตกแต่งรูปภาพ</h3>
+            <p class="card-text text-muted">บริการแต่งภาพ Retouch และคุมโทนสีภาพให้สวยงาม</p>
+            <button class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#imgModal3">ดูรูปภาพเพิ่มเติม</button>
+        </div>
+    </div>
+</div>
+    </div>
+</main>
+
+<div class="modal fade" id="imgModal1" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">ตัวอย่างบริการไกด์นำเที่ยว</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body text-center">
+                <img src="https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2025/1/19/26be7e76923544fdb1451083016dc285" class="img-fluid rounded" alt="Tour Guide">
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="imgModal2" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">ตัวอย่างงานถ่ายภาพ</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body text-center">
+                <img src="https://static.wixstatic.com/media/9b43ab_5494f2741bd543ff88bf7c7dc7544b1b~mv2.jpg" class="img-fluid rounded" alt="Photography">
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="imgModal3" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">ตัวอย่างงานตกแต่งภาพ</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body text-center">
+                <img src="https://www.dozzdiy.com/wp-content/uploads/2019/01/adult-adventure-beauty-1020016.jpg" class="img-fluid rounded" alt="Photo Editing">
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer class="bg-dark text-white pt-5 pb-4">
+    <div class="container text-center text-md-start">
+        <div class="row">
+            <div class="col-md-6 col-lg-4 mx-auto mt-3">
+                <h5 class="text-uppercase mb-4 font-weight-bold text-warning">ติดต่อเรา</h5>
+                <p>อีเมล: manitchanan.pis@spumail.net</p>
+                <p>เบอร์โทรศัพท์: 0994055624</p>
+                <p>ที่อยู่: 2410 2 Phahonyothin Rd, Sena Nikhom, Chatuchak, Bangkok 10900</p>
+            </div>
+            <div class="col-md-6 col-lg-4 mx-auto mt-3 text-center">
+                <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Follow Us</h5>
+                <a href="https://web.facebook.com/mp.cm.491606" target="_blank" class="text-white me-3 text-decoration-none">Facebook</a>
+    <a href="https://www.instagram.com/_zenbluu/?hl=en" target="_blank" class="text-white me-3 text-decoration-none">Instagram</a>
+    <a href="https://twitter.com" target="_blank" class="text-white text-decoration-none">Twitter</a>
+            </div>
+        </div>
+        <hr class="mb-4">
+        <div class="row align-items-center">
+            <div class="col-md-12 text-center">
+                <p>© 2026 : <strong>Manitchanan Pitlaengam</strong></p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
